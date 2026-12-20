@@ -23,7 +23,7 @@ Replace this output.
 
 ## Setup
 
-Keep every delivery path that the completed command supports, and remove unsupported paths before publishing its README. A command-line application should document a temporary invocation, a persistent installation, and a declarative Nix consumer configuration when those paths are available. Libraries instead document only their `moon add` dependency command.
+Choose one method. Remove unsupported paths before publishing (libraries document only `moon add`).
 
 ### Run without installing
 
@@ -88,5 +88,3 @@ For project structure and development commands, see [AGENTS.md](./AGENTS.md).
 ## License
 
 [MIT](./LICENSE)
-
-_This README was generated from the [share-artifact skill](https://raw.githubusercontent.com/totto2727-org/agent/refs/heads/main/plugins/totto2727-coding/skills/share-artifact/SKILL.md) and [README template](https://raw.githubusercontent.com/totto2727-org/agent/refs/heads/main/plugins/totto2727-coding/skills/share-artifact/readme/template.md)._
